@@ -34,3 +34,8 @@ _*.mq5
 _*.log
 *.tmp
 .claude/
+
+_shots.py
+_pwtmp/
+dashboard.log
+dashboard.err.log
