@@ -1,0 +1,36 @@
+# --- Generated data & research outputs (huge, local, regenerable) ---
+data/
+results/
+results_mt5/
+results_mt5_sharpe/
+history/
+*.parquet
+*.hcc
+*.pkl
+*.onnx
+*.ex5
+
+# --- Logs & campaign state ---
+*.log
+*.err.log
+campaign_report.json
+search_report.json
+stress_ranking.json
+summary.json
+
+# --- Python / venv / caches ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+pip-*/
+pip-build-*/
+pip-ephem-*/
+.pytest_cache/
+
+# --- Temp / scratch ---
+_*.mq5
+_*.log
+*.tmp
+.claude/
